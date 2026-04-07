@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "478207134441",
+    "project_id": "vehicle-management-43d0c",
+    "storage_bucket": "vehicle-management-43d0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:478207134441:android:2c84828d7272c04ea1be78",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpPu3neJYO1cRxdHzHHwhxCr6pE5Nm5vk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:478207134441:android:942e60f7fea7d47ea1be78",
+        "android_client_info": {
+          "package_name": "com.example.vehicle_app_clean"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpPu3neJYO1cRxdHzHHwhxCr6pE5Nm5vk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
