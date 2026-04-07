@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # vehicle_app_clean
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# vehicle-management-app
+>>>>>>> bba59b0477756e7ce71a92cb7de7b14c6aaa5c55
